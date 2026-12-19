@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "界面",
+    "description": "收紧对话段间距与行距，统一为 14px 字号，并给代码块加上明显边框、使用 Source Code Pro 字体。"
+  }
+}
